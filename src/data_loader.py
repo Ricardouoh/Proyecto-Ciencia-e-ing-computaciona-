@@ -3,7 +3,8 @@ from __future__ import annotations
 """
 Data Loader generico para tabulares.
 
-Soporta: CSV, JSONL/NDJSON, Parquet, Excel (XLS/XLSX), SAS XPT.
+Soporta: CSV, JSONL/NDJSON, Parquet, Excel (XLS/XLSX), SAS XPT. papa frita
+ella dice que no ,me conoce na na ana na na 
 - Carga 1 archivo o una carpeta completa (concatena por filas o merge por clave).
 - Normaliza nombres de columnas (snake_case).
 - Opcional: elimina columnas constantes/duplicadas, filas duplicadas.
